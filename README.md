@@ -2,6 +2,8 @@
 
 **BeneHack** and **BeneComic** are two free headline fonts. This repository contains the font files, the script that builds them and the website to try them.
 
+**Try them: [fonts.benedikt-pkr.info](https://fonts.benedikt-pkr.info)**
+
 ![CI](https://github.com/Beneking102/bene-design-font-preview/actions/workflows/ci.yml/badge.svg)
 [![Fonts: OFL-1.1](https://img.shields.io/badge/fonts-OFL--1.1-blue)](font-source/OFL.txt)
 
